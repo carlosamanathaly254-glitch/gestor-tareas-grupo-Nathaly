@@ -1,3 +1,3 @@
 # Gestor de Tareas
 
-Rol B: Integrante A
+Rol A: Lider
