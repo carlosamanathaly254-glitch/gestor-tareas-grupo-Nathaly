@@ -98,6 +98,13 @@ namespace GestorTareasSimple
                 string estado = completadas[idx] ? "[Hecha]" : "[Pendiente]";
                 Console.WriteLine($"{i + 1}. {estado} {nombres[idx]} (Prioridad: {prioridades[idx]})");
             }
+
+            for (int i = 0; i < orden.Count; i++)
+            {
+                int idx = orden[i];
+                string estado = completadas[idx] ? "Hecha" : "Pendiente";
+                Console.WriteLine($"{i + 1}. [{estado}] {nombres[idx]} (Prioridad: {prioridades[idx]})");
+            }
         }
 
         public static void Salir()
