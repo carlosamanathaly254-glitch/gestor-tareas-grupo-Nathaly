@@ -141,6 +141,15 @@ namespace GestorTareasSimple
                 Console.WriteLine("No hay tareas para eliminar.");
                 return;
             }
+            List<int> orden = ObtenerIndicesOrdenados();
+            for (int i = 0; i < orden.Count; i++)
+            {
+                int idx = orden[i];
+                string estado = completadas[idx] ? "Hecha" : "Pendiente";
+                Console.WriteLine($"{i + 1}. [{estado}] {nombres[idx]} (Prioridad: {prioridades[idx]})");
+            }
+
+            Console.Write("Número de tarea a eliminar: ");
         }
     }
 
