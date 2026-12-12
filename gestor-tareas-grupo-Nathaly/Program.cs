@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 
 namespace GestorTareasSimple
@@ -98,11 +98,44 @@ namespace GestorTareasSimple
                 string estado = completadas[idx] ? "[Hecha]" : "[Pendiente]";
                 Console.WriteLine($"{i + 1}. {estado} {nombres[idx]} (Prioridad: {prioridades[idx]})");
             }
+
+            for (int i = 0; i < orden.Count; i++)
+            {
+                int idx = orden[i];
+                string estado = completadas[idx] ? "Hecha" : "Pendiente";
+                Console.WriteLine($"{i + 1}. [{estado}] {nombres[idx]} (Prioridad: {prioridades[idx]})");
+            }
+
+            Console.Write("Número de tarea a marcar como hecha: ");
+            if (int.TryParse(Console.ReadLine(), out int num) && num >= 1 && num <= orden.Count)
+            {
+                completadas[orden[num - 1]] = true;
+                Console.WriteLine("Tarea marcada como hecha.");
+            }
+            else
+            {
+                Console.WriteLine("Número no válido.");
+            }
         }
 
         public static void Salir()
         {
             return;
         }
+
+        public static void MarcarComoHecha()
+        {
+            if (nombres.Count == 0)
+            {
+                Console.WriteLine("No hay tareas para marcar.");
+                return;
+            }
+
+            List<int> orden = ObtenerIndicesOrdenados();
+        }
+    }
+
+    
+}
     }
 }
