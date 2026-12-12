@@ -99,5 +99,10 @@ namespace GestorTareasSimple
                 Console.WriteLine($"{i + 1}. {estado} {nombres[idx]} (Prioridad: {prioridades[idx]})");
             }
         }
+
+        public static void Salir()
+        {
+            return;
+        }
     }
 }
