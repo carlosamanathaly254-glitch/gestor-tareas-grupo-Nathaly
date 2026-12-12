@@ -5,8 +5,12 @@ namespace GestorTareasSimple
 {
     public class Program
     {
+        public static List<string> nombres = new List<string>();
+        public static List<int> prioridades = new List<int>();
+        public static List<bool> completadas = new List<bool>();
         public static void Main(string[] args)
         {
+            
             int opcion = 0;
 
             while (opcion != 5)
