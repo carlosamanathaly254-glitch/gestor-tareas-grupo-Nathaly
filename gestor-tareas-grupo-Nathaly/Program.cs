@@ -1,4 +1,4 @@
-﻿﻿using System;
+using System;
 using System.Collections.Generic;
 
 namespace GestorTareasSimple
@@ -136,4 +136,6 @@ namespace GestorTareasSimple
     }
 
     
+}
+    }
 }
