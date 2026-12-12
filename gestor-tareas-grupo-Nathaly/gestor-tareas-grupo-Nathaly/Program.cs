@@ -53,5 +53,17 @@ namespace GestorTareasSimple
                 
             }
         }
+
+        public static void AgregarTarea()
+        {
+            Console.Write("Nombre de la tarea: ");
+            string? nombre = Console.ReadLine();
+
+            if (string.IsNullOrWhiteSpace(nombre))
+            {
+                Console.WriteLine("El nombre no puede estar vacío.");
+                return;
+            }
+        }
     }
 }
