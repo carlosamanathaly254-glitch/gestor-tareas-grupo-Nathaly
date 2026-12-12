@@ -64,6 +64,24 @@ namespace GestorTareasSimple
                 Console.WriteLine("El nombre no puede estar vacío.");
                 return;
             }
+            int prioridad = 0;
+            while (prioridad < 1 || prioridad > 3)
+            {
+                Console.Write("Prioridad (1 a 3): ");
+                if (!int.TryParse(Console.ReadLine(), out prioridad) || prioridad < 1 || prioridad > 3)
+                {
+                    Console.WriteLine("Debe ser un número entre 1 y 3.");
+                    prioridad = 0;
+                }
+            }
+
+            nombres.Add(nombre.Trim());
+            prioridades.Add(prioridad);
+            completadas.Add(false);
+
+            Console.WriteLine("Tarea agregada.");
         }
+
+
     }
 }
