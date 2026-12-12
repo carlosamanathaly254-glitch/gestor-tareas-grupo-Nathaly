@@ -92,6 +92,12 @@ namespace GestorTareasSimple
 
             List<int> orden = ObtenerIndicesOrdenados();
             Console.WriteLine("\n--- TAREAS (POR PRIORIDAD) ---");
+            for (int i = 0; i < orden.Count; i++)
+            {
+                int idx = orden[i];
+                string estado = completadas[idx] ? "[Hecha]" : "[Pendiente]";
+                Console.WriteLine($"{i + 1}. {estado} {nombres[idx]} (Prioridad: {prioridades[idx]})");
+            }
         }
     }
 }
