@@ -1,4 +1,4 @@
-﻿﻿﻿using System;
+using System;
 using System.Collections.Generic;
 
 namespace GestorTareasSimple
@@ -133,7 +133,7 @@ namespace GestorTareasSimple
 
             List<int> orden = ObtenerIndicesOrdenados();
         }
-
+      
         public static void EliminarTarea()
         {
             if (nombres.Count == 0)
@@ -166,3 +166,11 @@ namespace GestorTareasSimple
     }
 
 }
+
+    }
+
+    
+}
+    }
+}
+
