@@ -150,6 +150,18 @@ namespace GestorTareasSimple
             }
 
             Console.Write("Número de tarea a eliminar: ");
+            if (int.TryParse(Console.ReadLine(), out int num) && num >= 1 && num <= orden.Count)
+            {
+                int idxReal = orden[num - 1];
+                nombres.RemoveAt(idxReal);
+                prioridades.RemoveAt(idxReal);
+                completadas.RemoveAt(idxReal);
+                Console.WriteLine("Tarea eliminada.");
+            }
+            else
+            {
+                Console.WriteLine("Número no válido.");
+            }
         }
     }
 
